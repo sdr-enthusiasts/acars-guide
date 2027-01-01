@@ -37,7 +37,7 @@ The simplest solution is to get one or more RTL-SDR compatible SDRs. Make sure t
 
 - [RTL-SDR Blog v3]([RTL-SDR Blog](https://www.rtl-sdr.com/v3/))
 - [RTL-SDR Blog v4](https://www.rtl-sdr.com/v4/)
-- [ADSBExchange Orange](https://store.adsbexchange.com/collections/frontpage/products/adsbexchange-com-orange-r860-rtl2832u-0-5-ppm-tcxo-sdr-w-amp)
+- ADSBExchange Orange
 - any of the [NooElec NESDR SDRs](https://www.nooelec.com/store/sdr.html)
 - Cheaper no-name or other brand RTL-SDR devices may work as well. We recommend devices that have a TXCO on board and that have a clock precision of 1 PPM or better
 
@@ -59,7 +59,7 @@ If you have only 1 SDR you can dedicate to ACARS/VDL-M2 reception, you should co
 
 ### Low Noise Amplifiers
 
-Sometimes it's desired to have a LNA (low noise amplifier) between your SDR and your antenna. Some SDRs (for example the [ADSBExchange Orange](https://store.adsbexchange.com/collections/frontpage/products/adsbexchange-com-orange-r860-rtl2832u-0-5-ppm-tcxo-sdr-w-amp)) have a built-in LNA. If your SDR doesn't have a built-in LNA, you can optionally consider to add one between your SDR and your antenna.
+Sometimes it's desired to have a LNA (low noise amplifier) between your SDR and your antenna. Some SDRs (for example the ADSBExchange Orange) have a built-in LNA. If your SDR doesn't have a built-in LNA, you can optionally consider to add one between your SDR and your antenna.
 
 We don't have a recommendation for a specific LNA model. We have seen people successfully use NooElec LNAs and cheap AliExpress LNAs. You should be careful to assess a few characteristics when using an LNA:
 
